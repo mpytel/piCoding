@@ -1,0 +1,29 @@
+[project]
+
+name = "piCoding"
+version = "0.1.0"
+description = "piCoding related project"
+readme = "README.md"
+license = {text = "piDev License"}
+authors = [
+{name = "mpytel", email = "smartypi@pidev.com"}
+]
+maintainers = [
+{name = "mpytel", email = "smartypi@pidev.com"}
+]
+dependencies = [
+    "devtools==0.12.2",
+    "pytest==9.0.3",
+    "black==26.3.1",
+    "prompt_toolkit==3.0.52",
+    "setuptools==82.0.1"
+]
+
+[build-system]
+requires = ["setuptools==82.0.1", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+[project.scripts]
+piCoding = "piCoding.main:main"

@@ -1,0 +1,289 @@
+{
+    "fields": {
+        "name": "piCoding",
+        "version": "0.1.0",
+        "description": "A command line interface package for developers to build upon.",
+        "readme": "README.md",
+        "license": "piDev License",
+        "authors": "mpytel",
+        "authorsEmail": "smartypi@pidev.com",
+        "maintainers": "mpytel",
+        "maintainersEmail": "smartypi@pidev.com",
+        "classifiers": "classifiers=[\n    \"Programming Language :: Python\",\n    \"Programming Language :: Python :: 3.10\",\n    ]",
+        "git_initialized": "False"
+    },
+    "doNotTrack": [
+        "*__init__*",
+        "*__main__*",
+        "*__pyproject__*",
+        "*__pycache__*",
+        ".pytest_cache*",
+        "*__setup__*",
+        "*__version__*",
+        "*__sync__*",
+        "*__template__*",
+        "*__test__*",
+        "*__temp__*",
+        "piCoding.egg-info",
+        "*__genTempSyncData__*",
+        "env/**/*",
+        "scripts/**/*",
+        "genTempSyncData.json",
+        "src/piCoding/commands/commands.json",
+        "src/piCoding/templates/**/*",
+        "src/piCoding/proj_templates/**/*",
+        "newTemplates/**/*"
+    ],
+    "/Users/primwind/cm2p_spawn/piCoding/README_Command_modifications.md": {
+        "fileMD5": "8839a0328514f139b18b346a0069431f",
+        "template": "README_Command_modifications_template",
+        "tempFileName": "/Users/primwind/proj/dev/cmd2packs/src/cmd2packs/templates/cmd2packs/README_Command_modifications_template.py",
+        "tempMD5": "bc61a9001d148bfcdeb937324bd80ad2"
+    },
+    "/Users/primwind/cm2p_spawn/piCoding/src/piCoding/main.py": {
+        "fileMD5": "6d0ffb5e2998f68cf9c04f825ff55d25",
+        "template": "main_template",
+        "tempFileName": "/Users/primwind/proj/dev/cmd2packs/src/cmd2packs/templates/cmd2packs/main_template.py",
+        "tempMD5": "4c19b7b9507cc5e2506a46cd51916b58"
+    },
+    "/Users/primwind/cm2p_spawn/piCoding/README.md": {
+        "fileMD5": "48a4f963c3d81f64360bf2c307b383aa",
+        "template": "README_template",
+        "tempFileName": "/Users/primwind/proj/dev/cmd2packs/src/cmd2packs/templates/cmd2packs/README_template.py",
+        "tempMD5": "12843c3140134d8bc26053a827002722"
+    },
+    "/Users/primwind/cm2p_spawn/piCoding/src/piCoding/classes/writeCLIPackage.py": {
+        "fileMD5": "b37564f37d5fbd7e02f587669143ed79",
+        "template": "writeCLIPackage_template",
+        "tempFileName": "/Users/primwind/proj/dev/cmd2packs/src/cmd2packs/templates/cmd2packs/classes/writeCLIPackage_template.py",
+        "tempMD5": "cd3edf062003d1f280ba45511187cb60"
+    },
+    "/Users/primwind/cm2p_spawn/piCoding/src/piCoding/classes/TemplateSyncer.py": {
+        "fileMD5": "aefb4b4c9e22ee74e1851977ff8ab410",
+        "template": "TemplateSyncer_template",
+        "tempFileName": "/Users/primwind/proj/dev/cmd2packs/src/cmd2packs/templates/cmd2packs/classes/TemplateSyncer_template.py",
+        "tempMD5": "d222aec9275c9e1648ff4fc0de35f235"
+    },
+    "/Users/primwind/cm2p_spawn/piCoding/src/piCoding/classes/optSwitches.py": {
+        "fileMD5": "165d53cf821fafb02399475ce0df3583",
+        "template": "optSwitches_template",
+        "tempFileName": "/Users/primwind/proj/dev/cmd2packs/src/cmd2packs/templates/cmd2packs/classes/optSwitches_template.py",
+        "tempMD5": "7be522db4d136bf7f1bac76b30058e80"
+    },
+    "/Users/primwind/cm2p_spawn/piCoding/src/piCoding/classes/writePyProject.py": {
+        "fileMD5": "26dd3552f1c324d54442f3839ccad920",
+        "template": "writePyProject_template",
+        "tempFileName": "/Users/primwind/proj/dev/cmd2packs/src/cmd2packs/templates/cmd2packs/classes/writePyProject_template.py",
+        "tempMD5": "f400613142b1ba6780c70bde22fc5d73"
+    },
+    "/Users/primwind/cm2p_spawn/piCoding/src/piCoding/classes/CommandManager.py": {
+        "fileMD5": "1d88823b7798f6c66ce74e06359c769f",
+        "template": "CommandManager_template",
+        "tempFileName": "/Users/primwind/proj/dev/cmd2packs/src/cmd2packs/templates/cmd2packs/classes/CommandManager_template.py",
+        "tempMD5": "a5b70da27e4388dcfe85e596695dcacf"
+    },
+    "/Users/primwind/cm2p_spawn/piCoding/src/piCoding/classes/SourceSyncer.py": {
+        "fileMD5": "d9d30ce7d0097b7987220f5e70362574",
+        "template": "SourceSyncer_template",
+        "tempFileName": "/Users/primwind/proj/dev/cmd2packs/src/cmd2packs/templates/cmd2packs/classes/SourceSyncer_template.py",
+        "tempMD5": "e2b2ee2cb3b5b0d3f36164ce66d9fe9a"
+    },
+    "/Users/primwind/cm2p_spawn/piCoding/src/piCoding/classes/argParse.py": {
+        "fileMD5": "86e1abd313dd2e6fa75d09672877e4b8",
+        "template": "argParse_template",
+        "tempFileName": "/Users/primwind/proj/dev/cmd2packs/src/cmd2packs/templates/cmd2packs/classes/argParse_template.py",
+        "tempMD5": "bde3d071260d6fc6a044829fa21339bd"
+    },
+    "/Users/primwind/cm2p_spawn/piCoding/src/piCoding/tests/test_argCmdDef_roundtrip.py": {
+        "fileMD5": "31f4b4ceb20b51a90d08560ce840c5f8",
+        "template": "test_argCmdDef_roundtrip_template",
+        "tempFileName": "/Users/primwind/proj/dev/cmd2packs/src/cmd2packs/templates/cmd2packs/tests/test_argCmdDef_roundtrip_template.py",
+        "tempMD5": "aec575cf1d4830e760dd4abeb04a754b"
+    },
+    "/Users/primwind/cm2p_spawn/piCoding/src/piCoding/tests/test_modCmd_roundtrip.py": {
+        "fileMD5": "812ef8c87991c476298afd5a152e29a8",
+        "template": "test_modCmd_roundtrip_template",
+        "tempFileName": "/Users/primwind/proj/dev/cmd2packs/src/cmd2packs/templates/cmd2packs/tests/test_modCmd_roundtrip_template.py",
+        "tempMD5": "a629e597a752a53696cf09584891f990"
+    },
+    "/Users/primwind/cm2p_spawn/piCoding/src/piCoding/tests/test_newCmd_roundtrip.py": {
+        "fileMD5": "a46bd6261fb000e535f072fe869db67e",
+        "template": "test_newCmd_roundtrip_template",
+        "tempFileName": "/Users/primwind/proj/dev/cmd2packs/src/cmd2packs/templates/cmd2packs/tests/test_newCmd_roundtrip_template.py",
+        "tempMD5": "fd79f92ef7405129779356f325e769c5"
+    },
+    "/Users/primwind/cm2p_spawn/piCoding/src/piCoding/tests/test_rmCmd_roundtrip.py": {
+        "fileMD5": "ccb90ad2f558801d97ae5b2c3becef5b",
+        "template": "test_rmCmd_roundtrip_template",
+        "tempFileName": "/Users/primwind/proj/dev/cmd2packs/src/cmd2packs/templates/cmd2packs/tests/test_rmCmd_roundtrip_template.py",
+        "tempMD5": "038274356d0128a97063e21aff617a9b"
+    },
+    "/Users/primwind/cm2p_spawn/piCoding/src/piCoding/tests/test_showCmd.py": {
+        "fileMD5": "e90c0bf77007f000394685d2403602b7",
+        "template": "test_showCmd_template",
+        "tempFileName": "/Users/primwind/proj/dev/cmd2packs/src/cmd2packs/templates/cmd2packs/tests/test_showCmd_template.py",
+        "tempMD5": "a41794fda419300e760d2e7579a0a96c"
+    },
+    "/Users/primwind/cm2p_spawn/piCoding/src/piCoding/tests/utilities_for_test.py": {
+        "fileMD5": "c3f77b71bf137f0d8fe6f814790d5baa",
+        "template": "utilities_for_test_template",
+        "tempFileName": "/Users/primwind/proj/dev/cmd2packs/src/cmd2packs/templates/cmd2packs/tests/utilities_for_test_template.py",
+        "tempMD5": "93c39c7fd00465d7a0997e4842f9dc22"
+    },
+    "/Users/primwind/cm2p_spawn/piCoding/.github/copilot_instructions_cmd2packs_template.py": {
+        "fileMD5": "da7aaf6f88ccabc05ca95e7476799098",
+        "template": "copilot_instructions_cmd2packs_template_template",
+        "tempFileName": "/Users/primwind/proj/dev/cmd2packs/src/cmd2packs/templates/cmd2packs/.github/copilot_instructions_cmd2packs_template_template.py",
+        "tempMD5": "3701cdab9e6d85cd577132bc3ed24bd1"
+    },
+    "/Users/primwind/cm2p_spawn/piCoding/.github/copilot_instructions.md": {
+        "fileMD5": "40e27c53d92ed76255bdabd359bd854f",
+        "template": "copilot_instructions_template",
+        "tempFileName": "/Users/primwind/proj/dev/cmd2packs/src/cmd2packs/templates/cmd2packs/.github/copilot_instructions_template.py",
+        "tempMD5": "d5c7686f6194d7ac5d201e26b4a5f497"
+    },
+    "/Users/primwind/cm2p_spawn/piCoding/.github/copilot_instructions_cmd2packs.py": {
+        "fileMD5": "7fa9064e3cf89479f0c148e5860a4bf6",
+        "template": "copilot_instructions_cmd2packs_template",
+        "tempFileName": "/Users/primwind/proj/dev/cmd2packs/src/cmd2packs/templates/cmd2packs/.github/copilot_instructions_cmd2packs_template.py",
+        "tempMD5": "ee3a6db5187ffa05225ee7df82886015"
+    },
+    "/Users/primwind/cm2p_spawn/piCoding/.github/copilot_instructions_template.py": {
+        "fileMD5": "353b0b45ba4378266fa93fb8250ffbb3",
+        "template": "copilot_instructions_template_template",
+        "tempFileName": "/Users/primwind/proj/dev/cmd2packs/src/cmd2packs/templates/cmd2packs/.github/copilot_instructions_template_template.py",
+        "tempMD5": "4a3e3761fb970d1504f092ce6ccb2c98"
+    },
+    "/Users/primwind/cm2p_spawn/piCoding/src/piCoding/commands/newCmd.py": {
+        "fileMD5": "37c7d223184bb6882a3acd67d1f82cf7",
+        "template": "newCmd_template",
+        "tempFileName": "/Users/primwind/proj/dev/cmd2packs/src/cmd2packs/templates/cmd2packs/commands/newCmd_template.py",
+        "tempMD5": "cd8f0e5c446091f98a64f3b42337e7cf"
+    },
+    "/Users/primwind/cm2p_spawn/piCoding/src/piCoding/commands/cmdOptSwitchboard.py": {
+        "fileMD5": "226e0e830b1b6e64bf2bf9fcf1950d76",
+        "template": "cmdOptSwitchboard_template",
+        "tempFileName": "/Users/primwind/proj/dev/cmd2packs/src/cmd2packs/templates/cmd2packs/commands/cmdOptSwitchboard_template.py",
+        "tempMD5": "b102656646ad43c9c045e6fb0066d799"
+    },
+    "/Users/primwind/cm2p_spawn/piCoding/src/piCoding/commands/tmplMgt.py": {
+        "fileMD5": "e81d68b302afac673541ea96fe51c81d",
+        "template": "tmplMgt_template",
+        "tempFileName": "/Users/primwind/proj/dev/cmd2packs/src/cmd2packs/templates/cmd2packs/commands/tmplMgt_template.py",
+        "tempMD5": "c3603f65bedd51eae3c91becb1df910c"
+    },
+    "/Users/primwind/cm2p_spawn/piCoding/src/piCoding/commands/fileDiff.py": {
+        "fileMD5": "115f76713b8839e6a196610b67a6ef50",
+        "template": "fileDiff_template",
+        "tempFileName": "/Users/primwind/proj/dev/cmd2packs/src/cmd2packs/templates/cmd2packs/commands/fileDiff_template.py",
+        "tempMD5": "bacd03f7538549b44716ef2163d27bfb"
+    },
+    "/Users/primwind/cm2p_spawn/piCoding/src/piCoding/commands/cliPrompt.py": {
+        "fileMD5": "114c31c051cb11e326a98d1eee6f167e",
+        "template": "cliPrompt_template",
+        "tempFileName": "/Users/primwind/proj/dev/cmd2packs/src/cmd2packs/templates/cmd2packs/commands/cliPrompt_template.py",
+        "tempMD5": "20f64dfd4b29a0cae1124c9e76725717"
+    },
+    "/Users/primwind/cm2p_spawn/piCoding/src/piCoding/commands/showCmd.py": {
+        "fileMD5": "7c16e43c6c688669788cfb855df83027",
+        "template": "showCmd_template",
+        "tempFileName": "/Users/primwind/proj/dev/cmd2packs/src/cmd2packs/templates/cmd2packs/commands/showCmd_template.py",
+        "tempMD5": "0f0fb5d11ce210df220f85c57f8a3ef8"
+    },
+    "/Users/primwind/cm2p_spawn/piCoding/src/piCoding/commands/cmdSwitchboard.py": {
+        "fileMD5": "5903ed5acc6217630fb755c7b84093d8",
+        "template": "cmdSwitchboard_template",
+        "tempFileName": "/Users/primwind/proj/dev/cmd2packs/src/cmd2packs/templates/cmd2packs/commands/cmdSwitchboard_template.py",
+        "tempMD5": "7d3bb77702483ed4a0a5a387cb1caa99"
+    },
+    "/Users/primwind/cm2p_spawn/piCoding/src/piCoding/commands/switchFlags.py": {
+        "fileMD5": "8201ab2dd1078bd0698e27caf98e020a",
+        "template": "switchFlags_template",
+        "tempFileName": "/Users/primwind/proj/dev/cmd2packs/src/cmd2packs/templates/cmd2packs/commands/switchFlags_template.py",
+        "tempMD5": "b4c0bc648f8aec267adaa81712ade70b"
+    },
+    "/Users/primwind/cm2p_spawn/piCoding/src/piCoding/commands/rmCmd.py": {
+        "fileMD5": "e250e86ba79928afb21258abd0775d1f",
+        "template": "rmCmd_template",
+        "tempFileName": "/Users/primwind/proj/dev/cmd2packs/src/cmd2packs/templates/cmd2packs/commands/rmCmd_template.py",
+        "tempMD5": "28c575558275c09667af1f88409276ad"
+    },
+    "/Users/primwind/cm2p_spawn/piCoding/src/piCoding/commands/commands.py": {
+        "fileMD5": "fe6ed50ab58bfb5b2f7b29b697c9b67e",
+        "template": "commands_template",
+        "tempFileName": "/Users/primwind/proj/dev/cmd2packs/src/cmd2packs/templates/cmd2packs/commands/commands_template.py",
+        "tempMD5": "75cf72e7235a20e5d66ec664fdb0fbc2"
+    },
+    "/Users/primwind/cm2p_spawn/piCoding/src/piCoding/commands/modCmd.py": {
+        "fileMD5": "3684b966ddba925b9688d45b5b73b6f3",
+        "template": "modCmd_template",
+        "tempFileName": "/Users/primwind/proj/dev/cmd2packs/src/cmd2packs/templates/cmd2packs/commands/modCmd_template.py",
+        "tempMD5": "2f863db013a5da3898efe77422b8e311"
+    },
+    "/Users/primwind/cm2p_spawn/piCoding/src/piCoding/commands/templates/argDefTemplate.py": {
+        "fileMD5": "5f27e2f0b45efdd6c69837b67f55d706",
+        "template": "argDefTemplate_template",
+        "tempFileName": "/Users/primwind/proj/dev/cmd2packs/src/cmd2packs/templates/cmd2packs/commands/templates/argDefTemplate_template.py",
+        "tempMD5": "791496b664b4084053f62742dbf66b92"
+    },
+    "/Users/primwind/cm2p_spawn/piCoding/src/piCoding/commands/templates/argCmdDef.py": {
+        "fileMD5": "03732163cadf667070f582bb983d4347",
+        "template": "argCmdDef_template",
+        "tempFileName": "/Users/primwind/proj/dev/cmd2packs/src/cmd2packs/templates/cmd2packs/commands/templates/argCmdDef_template.py",
+        "tempMD5": "6508768f629346a33df5f19bcfbd2de1"
+    },
+    "/Users/primwind/cm2p_spawn/piCoding/src/piCoding/commands/templates/simple.py": {
+        "fileMD5": "12f2fed80b0bacb6913a452a809da22d",
+        "template": "simple_template",
+        "tempFileName": "/Users/primwind/proj/dev/cmd2packs/src/cmd2packs/templates/cmd2packs/commands/templates/simple_template.py",
+        "tempMD5": "50811901b3a9b9bd9f25c3248ab0d581"
+    },
+    "/Users/primwind/cm2p_spawn/piCoding/src/piCoding/commands/templates/asyncDef.py": {
+        "fileMD5": "0a8bac7f203ce71a735c2dacd9d75c69",
+        "template": "asyncDef_template",
+        "tempFileName": "/Users/primwind/proj/dev/cmd2packs/src/cmd2packs/templates/cmd2packs/commands/templates/asyncDef_template.py",
+        "tempMD5": "1b370a7e689fff8cc1e353c31c8ca236"
+    },
+    "/Users/primwind/cm2p_spawn/piCoding/src/piCoding/commands/templates/classCall.py": {
+        "fileMD5": "8b5fbaf82e1652b8509e27a4ebd4a995",
+        "template": "classCall_template",
+        "tempFileName": "/Users/primwind/proj/dev/cmd2packs/src/cmd2packs/templates/cmd2packs/commands/templates/classCall_template.py",
+        "tempMD5": "f3d49d7cde0d32aafe30add022211e41"
+    },
+    "/Users/primwind/cm2p_spawn/piCoding/src/piCoding/defs/createzVirtualEnv.py": {
+        "fileMD5": "e1a2a272e9ea1c062a03912629b21df7",
+        "template": "createzVirtualEnv_template",
+        "tempFileName": "/Users/primwind/proj/dev/cmd2packs/src/cmd2packs/templates/cmd2packs/defs/createzVirtualEnv_template.py",
+        "tempMD5": "5b59c88861f49945394c0ec909946232"
+    },
+    "/Users/primwind/cm2p_spawn/piCoding/src/piCoding/defs/validation.py": {
+        "fileMD5": "057d5523e4a712eb0c438085948e0800",
+        "template": "validation_template",
+        "tempFileName": "/Users/primwind/proj/dev/cmd2packs/src/cmd2packs/templates/cmd2packs/defs/validation_template.py",
+        "tempMD5": "eea9f908419096838f5f9c6454a9cef5"
+    },
+    "/Users/primwind/cm2p_spawn/piCoding/src/piCoding/defs/utilities.py": {
+        "fileMD5": "661140400b368df446893fa792af8af1",
+        "template": "utilities_template",
+        "tempFileName": "/Users/primwind/proj/dev/cmd2packs/src/cmd2packs/templates/cmd2packs/defs/utilities_template.py",
+        "tempMD5": "9d5fc25515e33a5f6b0506c4430f0bbd"
+    },
+    "/Users/primwind/cm2p_spawn/piCoding/src/piCoding/defs/config.py": {
+        "fileMD5": "ca1970fe7bb2f99056b25671d50e1a25",
+        "template": "config_template",
+        "tempFileName": "/Users/primwind/proj/dev/cmd2packs/src/cmd2packs/templates/cmd2packs/defs/config_template.py",
+        "tempMD5": "46f1c9eac9ce4df03d4df47188d05748"
+    },
+    "/Users/primwind/cm2p_spawn/piCoding/src/piCoding/defs/cmdUtils.py": {
+        "fileMD5": "830a6f01e70a908fffe135fa2d85d87b",
+        "template": "cmdUtils_template",
+        "tempFileName": "/Users/primwind/proj/dev/cmd2packs/src/cmd2packs/templates/cmd2packs/defs/cmdUtils_template.py",
+        "tempMD5": "9d236f4796beed935ddfa35af4f334bc"
+    },
+    "/Users/primwind/cm2p_spawn/piCoding/src/piCoding/defs/logIt.py": {
+        "fileMD5": "81d580c2830e6fa6c03132c6353a375a",
+        "template": "logIt_template",
+        "tempFileName": "/Users/primwind/proj/dev/cmd2packs/src/cmd2packs/templates/cmd2packs/defs/logIt_template.py",
+        "tempMD5": "cd184530305c65edf0c4ec04c6457dda"
+    }
+}

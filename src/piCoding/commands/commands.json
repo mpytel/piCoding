@@ -1,0 +1,85 @@
+{
+  "switchFlags": {
+    "switchFlags": {
+      "s": "show splash"
+    }
+  },
+  "modCmd": {
+    "description": "Modify a command or argument descriptions, or add another argument for command. The cmdName.py file will not be modified.",
+    "option_switches": {},
+    "option_strings": {},
+    "arguments": {
+      "cmdName": "Name of command being modified",
+      "argName": "(argName...) Optional names of argument(s) to modify."
+    }
+  },
+  "cliPrompt": {
+    "description": "Interactive CLI. with [Tab] completion. Type 'help'.",
+    "option_switches": {},
+    "option_strings": {},
+    "arguments": {}
+  },
+  "tmplMgt": {
+    "description": "piCoding template management for transferring new or modified command files with supporting files back to an editable install of comPackage, and spawning new derivative packages",
+    "option_switches": {
+      "black": "Use +black to enable and -black to disable, tracked python file formatting before template generation, and the new template after generation.",
+      "force": "Force template generation even if files are not modified.",
+      "test": "Run tests on the spawned package to verify it works properly (spawn command only)",
+      "defaults": "Use default values for all prompts (spawn command only)",
+      "GenTempSyncDataWrite": "Write genTempSyncData.json file for tracking generated files (spawn command only)",
+      "d": "Use defult values for spawning new packages.",
+      "g": "Write genTempSyncData.json file for tracking generated files.",
+      "t": "Run tests on the generated package to verify it works properly"
+    },
+    "option_strings": {
+      "zone": "Directory to spawn new package in."
+    },
+    "arguments": {
+      "status": "Show status of all tracked files",
+      "scanFiles": "Show detailed file discovery report including exclusions",
+      "listFiles": "List files by category: tracked, untracked, noTracked, or new",
+      "sync": "Synchronize all tracked files that have changes",
+      "trans": "Transfer new templates back to piCoding or check template alignment with 'chkTmpl'",
+      "listNew": "List current set of templates",
+      "track": "Track file or files using glob patterns for template sync (e.g., 'file.py', 'dir/*.py', 'dir/**/*.py')",
+      "untrack": "Remove a template from being tracked",
+      "spawn": "Create a new derivative package using piCoding templates (use with +d, +g, +t switches)",
+      "push": "Write source files from tracked templates (use optional path to limit)"
+    }
+  },
+  "rmCmd": {
+    "description": "Remove <cmdName> and delete file cmdName.py, or remove an argument for a command.",
+    "option_switches": {
+      "d": "Silently rm the command"
+    },
+    "option_strings": {},
+    "arguments": {
+      "cmdName": "Name of command to remove, cmdName.py and other commands listed as argument(s) will be delated.",
+      "argName": "Optional names of argument to remove."
+    }
+  },
+  "fileDiff": {
+    "description": "Show the differences between two files.",
+    "arguments": {
+      "origFile": "Original file name",
+      "newFile": "New file name"
+    }
+  },
+  "newCmd": {
+    "description": "Add new command <cmdName> with [argNames...]. Also creates a file cmdName.py.",
+    "option_switches": {
+      "d": "Silently use default description"
+    },
+    "option_strings": {},
+    "arguments": {
+      "cmdName": "Name of new command",
+      "argName": "(argName...) Optional names of argument to associate with the new command."
+    }
+  },
+  "showCmd": {
+    "description": "Show meta data about a command.",
+    "option_switches": {},
+    "option_strings": {},
+    "arguments": {}
+  }
+}
