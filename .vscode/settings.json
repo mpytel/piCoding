@@ -1,0 +1,15 @@
+{
+    "python.defaultInterpreterPath": "${workspaceFolder}/env/piCoding/bin/python",
+    "python.analysis.venvPath": "${workspaceFolder}/env",
+    "python.analysis.venv": "piCoding",
+    "python.analysis.extraPaths": [
+        "${workspaceFolder}/env/piCoding/lib/python3.14/site-packages"
+    ],
+    "python-envs.pythonProjects": [
+        {
+            "path": ".",
+            "envManager": "ms-python.python:system",
+            "packageManager": "ms-python.python:pip"
+        }
+    ]
+}

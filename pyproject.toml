@@ -16,11 +16,11 @@ dependencies = [
     "pytest==9.0.3",
     "black==26.3.1",
     "prompt_toolkit==3.0.52",
-    "setuptools==82.0.1"
+    "setuptools>=70"
 ]
 
 [build-system]
-requires = ["setuptools==82.0.1", "wheel"]
+requires = ["setuptools>=70", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [tool.setuptools.packages.find]

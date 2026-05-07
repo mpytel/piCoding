@@ -81,5 +81,33 @@
     "option_switches": {},
     "option_strings": {},
     "arguments": {}
+  },
+  "startServer": {
+    "description": "Start the HuggingFace model server on a specified host and port",
+    "option_switches": {
+      "quantize": "Enable model quantization to reduce memory usage (default: on)"
+    },
+    "option_strings": {
+      "host": "Host address to bind the server (default: 0.0.0.0)",
+      "port": "Port number for the server (default: 5511)"
+    },
+    "arguments": {
+      "modelName": "Optional model name to load on startup (e.g. TinyLlama/TinyLlama-1.1B-Chat-v1.0)"
+    }
+  },
+  "startChat": {
+    "description": "Start the interactive chat client to connect to the HuggingFace model server",
+    "option_switches": {
+      "force": "Connect even if the server health check fails"
+    },
+    "option_strings": {
+      "url": "Server URL (default: http://0.0.0.0:5511)",
+      "session": "Session ID for conversation history (default: default)",
+      "model": "Model name to use for this session",
+      "message": "Send a single message and exit (non-interactive mode)"
+    },
+    "arguments": {
+      "modelName": "Optional model name to use for the session"
+    }
   }
 }

@@ -1,0 +1,32 @@
+# Core Hugging Face libraries
+transformers>=4.40.0
+torch>=2.2.0
+accelerate>=0.27.0
+
+# Model quantization for memory efficiency (important for 24GB)
+bitsandbytes>=0.42.0
+
+# API server
+fastapi>=0.109.0
+uvicorn>=0.27.0
+pydantic>=2.6.0
+
+# Additional utilities
+sentencepiece>=0.1.99
+protobuf>=4.25.0
+safetensors>=0.4.2
+
+# Conversation and tokenization
+tiktoken>=0.6.0
+
+# YAML for configuration
+pyyaml>=6.0
+
+# System memory introspection (used for MPS OOM pre-check)
+psutil>=5.9.0
+
+# MLX inference for Apple Silicon (4-bit / quantized models via mlx-community)
+mlx-lm>=0.21.0
+
+# Optional but recommended for better performance on Apple Silicon
+# Install separately if needed: pip install --pre torch torchvision torchaudio --index-url https://download.pytorch.org/whl/nightly/cpu

@@ -1,0 +1,53 @@
+# HuggingFace Model Server Configuration
+
+# Default model to load on startup
+default_model: "TinyLlama/TinyLlama-1.1B-Chat-v1.0"
+
+# List of available models
+# Note: These are optimized for 24GB RAM. Larger models may require quantization.
+available_models:
+  # Small models (1-2GB) - Great for testing and quick responses
+  - "TinyLlama/TinyLlama-1.1B-Chat-v1.0"
+  - "microsoft/phi-2"
+  
+  # Medium models (3-7GB) - Good balance of quality and performance
+  - "HuggingFaceH4/zephyr-7b-beta"
+  - "mistralai/Mistral-7B-Instruct-v0.2"
+  - "meta-llama/Llama-2-7b-chat-hf"  # Requires HF authentication
+  
+  # Larger models (7GB+) - Better quality, slower inference
+  # These will benefit from quantization on 24GB RAM
+  - "meta-llama/Meta-Llama-3-8B-Instruct"  # Requires HF authentication
+
+  # MLX models (Apple Silicon only — 4-bit quantized, run natively via mlx-lm)
+  - "mlx-community/Qwen3.6-35B-A3B-4bit"
+  - "mlx-community/gemma-4-26b-a4b-4bit"
+
+# Server settings
+server:
+  host: "0.0.0.0"
+  port: 5511
+  
+# Generation defaults (can be overridden per request)
+generation:
+  max_new_tokens: 256  # Reduced to prevent long continuations
+  temperature: 0.7
+  top_p: 0.9
+  
+# Memory management
+memory:
+  # Use quantization by default to save memory
+  quantize: true
+  
+  # Clear cache after each generation (slower but uses less memory)
+  aggressive_memory_management: false
+
+  # Local directory to store downloaded models (avoids re-downloading on each switch)
+  # Set to null to use the default HuggingFace cache (~/.cache/huggingface/hub)
+  model_cache_dir: null
+
+# Note: For Llama models, you'll need to:
+# 1. Create a HuggingFace account at https://huggingface.co
+# 2. Request access to the model on its model card
+# 3. Generate an access token at https://huggingface.co/settings/tokens
+# 4. Login with: huggingface-cli login

@@ -1,0 +1,12 @@
+{
+  "option_switches": {},
+  "option_strings": {},
+  "commands": {
+    "newCmd": {
+      "option_switches": {},
+      "option_strings": {
+        "template": "classCall"
+      }
+    }
+  }
+}
